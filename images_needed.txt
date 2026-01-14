@@ -1,0 +1,16 @@
+To make the static HTML version work, you need to add these image files to the uploads/ folder:
+
+1. dress1.jpg - Elegant Evening Dress image
+2. blouse1.jpg - Casual Blouse image  
+3. jeans1.jpg - Designer Jeans image
+4. skirt1.jpg - Summer Skirt image
+5. blazer1.jpg - Professional Blazer image
+
+You can download sample fashion images from free stock photo sites like:
+- Unsplash.com
+- Pexels.com
+- Pixabay.com
+
+Search for "women's clothing" or specific items.
+
+For demonstration purposes, you can also create placeholder images or use any fashion-related images you have.
